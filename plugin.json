@@ -1,0 +1,19 @@
+{
+  "name": "career-coach-lite",
+  "displayName": "Oculix Career Coach Lite",
+  "version": "1.0.0",
+  "description": "ATS resume alignment analyzer and interview gap scorecard for Cloud Architects and senior engineering leads. Evaluates resumes against specific job descriptions.",
+  "author": {
+    "name": "Oculix",
+    "url": "https://oculix.io"
+  },
+  "homepage": "https://oculix.io/skills/career-coach/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oculixllc/career-coach-lite"
+  },
+  "suggestedPrompts": [
+    "Run /career-coach-lite to audit my resume against this job description",
+    "Score my technical resume match for this Cloud Architect role using /career-coach-lite"
+  ]
+}
