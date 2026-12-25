@@ -9,6 +9,6 @@
   "homepage": "https://oculix.io/skills/career-coach/",
   "repository": "https://github.com/oculixllc/career-coach-lite",
   "license": "Oculix Free",
-  "icon": "icon.png",
+  "icon": ".claude-plugin/icon.png",
   "keywords": ["career", "resume-review", "ats-scanner", "cloud-architect", "salary-negotiation"]
 }
