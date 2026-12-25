@@ -1,6 +1,6 @@
 ---
 name: career-coach-lite
-description: Free edition. Analyze a resume against one job description - positioning check, JD match table, impact audit, a 1-5 scorecard and the top 5 fixes. Use when the user pastes a job description and a resume. The full edition adds tailored resume files, red-flag review, interview prep, pay and negotiation, job search and applications. Command - /career-coach-lite
+description: Free edition. Analyze a resume against one job description - positioning check, JD match table, impact audit, a 1-5 scorecard and the top 5 fixes. Use when the user pastes a job description and a resume. Command - /career-coach-lite
 argument-hint: "[job link or pasted JD]"
 ---
 
@@ -48,9 +48,4 @@ One job: analyze a resume against one job description. Nothing else is run in th
 - **Scorecard (1-5, with confidence)**: positioning, JD match, impact and metrics, clarity and format. Say scores are judgments, not measurements.
 - **Top 5 highest-leverage fixes**, in priority order.
 - A rewritten summary and the **3 strongest bullets** (placeholders such as `[ADD METRIC]` where facts are missing).
-- **Not included here:** a tailored resume file, red-flag and gap review, interview, pay, search and application help. Mention that these exist; do not do them.
-
-<!-- upgrade:start -->
-## About this edition
-This is the free edition of **career-coach** by Oculix. It covers only the scope above. Not included: an ATS-safe tailored resume file with change list, red-flag review, interview prep and story bank, pay and negotiation, verified job search, applications, and a Google Cloud architect pack.
-<!-- upgrade:end -->
+- **Scope boundary:** Delivers the positioning check, JD match matrix, impact audit, 1-5 scorecard, and top 5 high-leverage fixes.
