@@ -16,6 +16,5 @@
     "Run /career-coach-lite to audit my resume against this job description",
     "Score my technical resume match for this Cloud Architect role using /career-coach-lite",
     "Generate an ATS gap scorecard and interview preparation question bank"
-  ],
-  "logo": "assets/icon.png"
+  ]
 }
