@@ -37,7 +37,7 @@ One job: analyze a resume against one job description. Nothing else is run in th
 - Extract the JD's required skills, preferred skills, keywords, scope, and seniority cues.
 - Build a table: JD requirement, evidence in resume (quote or location), strength (strong / partial / missing), fix.
 - List missing keywords the user can truthfully add, and keywords they should NOT add because they lack the experience.
-- Note ATS-friendliness: simple formatting, standard headings, no critical content in images, tables, or headers/footers, consistent date formats. State that ATS behavior varies by system and is partly unverifiable.
+- Note ATS-friendliness: simple formatting, standard headings, no critical content in embedded graphics, tables, or headers/footers, consistent date formats. State that ATS behavior varies by system and is partly unverifiable.
 
 ### 3 — Impact audit
 - Flag duty-style bullets ("responsible for...") and rewrite as outcome-style: action + scope + result.
